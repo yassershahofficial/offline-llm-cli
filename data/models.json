@@ -1,0 +1,25 @@
+{
+    "coding": {
+        "name": "Qwen Coder",
+        "path": "models/coding/qwen2.5-coder-7b/qwen2.5-coder-7b-instruct-q4_k_m-00001-of-00002.gguf",
+        "gpu_layers": 25
+    },
+
+    "general": {
+        "name": "Mistral",
+        "path": "models/general/mistral-7b/mistral-7b-instruct-v0.3-q4_k_m.gguf",
+        "gpu_layers": 25
+    },
+
+    "fast": {
+        "name": "Phi",
+        "path": "models/fast/phi-3.5-mini/phi-3.5-mini-instruct-q4_k_m.gguf",
+        "gpu_layers": 40
+    },
+
+    "reasoning": {
+        "name": "DeepSeek",
+        "path": "models/reasoning/deepseek-r1-7b/DeepSeek-R1-Distill-Qwen-7B-Q4_K_M.gguf",
+        "gpu_layers": 20
+    }
+}
